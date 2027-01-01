@@ -4,7 +4,6 @@
 
 ### **Adham Ashraf**  
 **AI Engineer**  
-**Junior Data Analyst**  
 🎓 Computer Science Student - AI Major 
 
 
